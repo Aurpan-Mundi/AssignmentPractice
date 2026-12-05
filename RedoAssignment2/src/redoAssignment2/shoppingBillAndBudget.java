@@ -37,7 +37,7 @@ public class shoppingBillAndBudget {
 	// not a member = discount - 0
 
 	void checkMember() {
-		if (isMember == true) {
+		if (isMember) {
 			// condition - if subtotal is equal or more than $100 - discount = 10%
 			if (subtotal >= 100) {
 				discount = (subtotal * 10) / 100;
